@@ -4,6 +4,7 @@
 [![codecov](https://codecov.io/gh/salimane/flask-mvc/branch/master/graph/badge.svg)](https://codecov.io/gh/salimane/flask-mvc)
 [![Maintenance](https://img.shields.io/maintenance/yes/2026.svg)](https://github.com/salimane/flask-mvc/commits/master)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Try it live](https://repospin.dev/badge.svg)](https://repospin.dev/r/salimane/flask-mvc)
 
 A minimal Flask boilerplate following the **MVC pattern** — designed as a clean starting point
 for new Python web applications.
